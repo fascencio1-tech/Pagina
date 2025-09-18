@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fernando Ascencio - Portafolio</title>
+
+    <style>
+        /* --- ESTILOS GENERALES --- */
+        body {
+            background: linear-gradient(135deg, #8e2de2, #ff6a00);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            /* Color de texto base para mejor contraste */
+            line-height: 1.6;
+            /* Mejora la legibilidad de los párrafos */
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            /* Sombra para que el texto resalte */
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            /* Un poco más grande para mayor impacto */
+        }
+
+        header p {
+            margin: 10px 0 0;
+            font-size: 1.2rem;
+            font-weight: lighter;
+            opacity: 0.9;
+            /* Un poco más sutil */
+        }
+
+        /* --- CONTENEDOR PRINCIPAL --- */
+        .recuadro {
+            background: #fff;
+            border-radius: 15px;
+            /* Bordes más suaves */
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            /* Sombra más pronunciada y moderna */
+            padding: 40px;
+            max-width: 800px;
+            margin: 40px auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+            /* Espacio entre secciones */
+        }
+
+        /* --- ESTILOS DE TEXTO DENTRO DEL RECUADRO --- */
+        h2,
+        h3 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #8e2de2;
+            /* Usamos un color del gradiente para consistencia */
+            font-size: 1.8rem;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+            /* Línea sutil para separar */
+        }
+
+        h3 {
+            color: #555;
+            font-size: 1.3rem;
+        }
+
+        /* Párrafos y listas alineados a la izquierda para mejor lectura */
+        p,
+        ul {
+            text-align: left;
+            margin-left: 0;
+            padding-left: 0;
+        }
+
+        ul {
+            list-style-position: inside;
+            /* Alinear viñetas con el texto */
+        }
+
+        li {
+            margin-bottom: 10px;
+            /* Espacio entre elementos de la lista */
+        }
+
+        /* --- SECCIÓN DE HOBBIES (REEMPLAZANDO LA TABLA) --- */
+        .hobbies-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+            /* Espacio entre elementos */
+            text-align: center;
+        }
+
+        .hobby-item {
+            flex-basis: 200px;
+            /* Ancho base para cada hobby */
+        }
+
+        .hobby-item img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            /* Asegura que la imagen cubra el espacio sin deformarse */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 10px;
+        }
+
+        /* --- FOOTER Y REDES SOCIALES --- */
+        footer p {
+            text-align: center;
+            font-size: 1.3rem;
+            color: #8e2de2;
+            margin-bottom: 20px;
+        }
+
+        /* Estilos de Uiverse.io para los botones de redes */
+        .parent {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .child {
+            width: 50px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transform-style: preserve-3d;
+            transition: all 0.3s cubic-bezier(0.68, 0.85, 0.265, 1.85);
+            border-radius: 10px;
+            /* Bordes más suaves */
+            margin: 0 10px;
+            /* Más espacio entre iconos */
+            box-shadow: inset 1px 1px 2px #fff, 0 0 5px #4442;
+        }
+
+        .child:hover {
+            transform: perspective(180px) rotateX(60deg) translateY(2px);
+        }
+
+        .child-2:hover {
+            box-shadow: 0px 10px 15px #ff00ff;
+        }
+
+        .child-3:hover {
+            box-shadow: 0px 10px 15px #000;
+        }
+
+        .child-4:hover {
+            box-shadow: 0px 10px 15px #4267b2;
+        }
+
+        .button {
+            cursor: pointer;
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: transparent;
+            font-size: 20px;
+            transition: 0.5s cubic-bezier(0.68, -0.85, 0.265, 1.55);
+        }
+
+        .child:hover>.button {
+            transform: translate3d(0px, 20px, 30px);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Fernando Ascencio</h1>
+        <p>Estudiante de Ingeniería en Tecnologías de Internet en la Universidad de Colima</p>
+    </header>
+
+    <div class="recuadro">
+        <section>
+            <h2>¿QUIÉN SOY? 🤓</h2>
+            <p>
+                Soy Fernando Antonio Ascencio Zúñiga, un apasionado estudiante de la carrera de Ingeniería en
+                Tecnologías de Internet. Me encanta aprender sobre el desarrollo web y crear soluciones digitales.
+            </p>
+        </section>
+
+        <section>
+            <h2>HABILIDADES 🧐</h2>
+            <ul>
+                <li>Manejo de manera fluida <strong>JavaScript</strong> para dar interactividad a los sitios web.</li>
+                <li>Tengo conocimientos sólidos en <strong>HTML y CSS</strong> para la estructura y el diseño.</li>
+                <li>Empiezo a utilizar plataformas como <strong>Git y GitHub</strong> para el control de versiones.</li>
+                <li>Estoy aprendiendo a utilizar frameworks como <strong>Bootstrap y Tailwind CSS</strong> para agilizar
+                    el desarrollo.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>PROYECTOS A FUTURO 🚀</h2>
+            <ul>
+                <li>
+                    <h3>Ser entrenador de algún equipo de fútbol (DT)</h3>
+                    <p>Es algo a largo plazo, pero me gustaría cumplirlo. Ya tengo un pequeño conocimiento sobre la
+                        dirección técnica y la estrategia deportiva.</p>
+                </li>
+                <li>
+                    <h3>Crear mi propio Videojuego</h3>
+                    <p>Este es un proyecto a mediano plazo. Me encantaría desarrollar un videojuego, explorando
+                        diferentes géneros y mecánicas de juego.</p>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>¿QUÉ HAGO EN MIS TIEMPOS LIBRES? 🤔</h2>
+            <div class="hobbies-grid">
+                <div class="hobby-item">
+                    <img src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbg_y9PLFOmfOBYrnnOUD7oE_HIqepYXWqzU3q3u84Qy89frYC2YXrFile3u8uTSSjJWz_MidYmB0DkVv2kPiU8yw4auJElxUy2CJHX4ab-g"
+                        alt="Pósters de películas">
+                    <strong>Ver películas</strong>
+                </div>
+                <div class="hobby-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxaaSZenDTceTNHGoSvVuSfXO9ixUqPtQdbA&s"
+                        alt="Balón de fútbol en un campo">
+                    <strong>Jugar fútbol</strong>
+                </div>
+                <div class="hobby-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrHlYvrhteTHcEJk7j989HmC_4bSheRBfB2Q&s" alt="Gato naranja">
+                    <strong>Practicar programación</strong>
+                </div>
+                <div class="hobby-item">
+                    <img src="data:image/jpeg;base64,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"
+                        alt="Escritorio con laptop y café">
+                    <strong>Videojuegos (PC y móvil)</strong>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>MIS AVENTURAS O VIAJES ✈️</h2>
+            <ul>
+                <li>
+                    <h3>Manzanillo (Hotel Gran Festivall)</h3>
+                    <p>Normalmente, cada año voy con mi familia a este hotel que nos gusta mucho. Casi siempre es para
+                        celebrar mi cumpleaños y el de mis hermanos.</p>
+                </li>
+                <li>
+                    <h3>El Terrero</h3>
+                    <p>Un lugar ideal para conectar con la naturaleza y disfrutar del aire libre.</p>
+                </li>
+                <li>
+                    <h3>Hotel Fiesta Mexicana</h3>
+                    <p>A este hotel fui recientemente, también en un viaje familiar para relajarnos y pasar tiempo
+                        juntos.</p>
+                </li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Mis redes sociales 📱</p>
+        </footer>
+        <div class="parent">
+            <div class="child child-2">
+                <button class="button btn-2" onclick="window.open('https://www.instagram.com/fern_andoasc23/')">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 448 512" fill="#ff00ff">
+                        <path
+                            d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z" />
+                    </svg>
+                </button>
+            </div>
+            <div class="child child-3">
+                <button class="button btn-3" onclick="window.open('https://github.com/fascencio1-tech')">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 496 512">
+                        <path
+                            d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
+                    </svg>
+                </button>
+            </div>
+            <div class="child child-4">
+                <button class="button btn-4" onclick="window.open('https://www.facebook.com/share/1NsxP9LDfP/')">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="1em" viewBox="0 0 320 512" fill="#4267B2">
+                        <path
+                            d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
